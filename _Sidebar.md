@@ -1,4 +1,8 @@
 * [About](Placeholder)
 * [Instructions](Placeholder)
 * [Documentation](https://github.com/grimechristopher/wildfire-detection/wiki/Documentation)
+  * [detect_smoke.py](https://github.com/grimechristopher/wildfire-detection/wiki/detect_smoke.py)
   * [train_model.py](https://github.com/grimechristopher/wildfire-detection/wiki/train_model.py)
+  * [detection_helpers.py](https://github.com/grimechristopher/wildfire-detection/wiki/detection_helpers.py)
+  * [run.py](https://github.com/grimechristopher/wildfire-detection/wiki/run.py)
+  * [settings.py](https://github.com/grimechristopher/wildfire-detection/wiki/settings.py)
