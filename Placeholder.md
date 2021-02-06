@@ -1,1 +1,2 @@
-# How to run the software
+# Instructions
+How to run the software
