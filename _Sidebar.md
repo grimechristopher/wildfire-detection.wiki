@@ -6,4 +6,6 @@
   * [detection_helpers.py](detection_helpers.py)
   * [run.py](run.py)
   * [settings.py](settings.py)
+  * [CaptureScreenshot.py](CaptureScreenshot.py)
+  * [SendEmail.py](SendEmail.py)
 * [Helpful Links and Info](Helpful-Links-and-Info)
