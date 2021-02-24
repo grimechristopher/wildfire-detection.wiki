@@ -1,0 +1,1 @@
+The SendEmail.py will send a premade message to the desired email using a gmail account that has been set up. This program should run every time a potential fire is detected from the screenshots from the run.py file. 
