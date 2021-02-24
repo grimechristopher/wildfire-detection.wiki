@@ -1,0 +1,1 @@
+The CaptureScreenshot.py captures a screenshot of any live camera footage. This screenshot is saved to the desired user’s library. The CaptureScreenshot.py should be saved to the task scheduler program on Windows operating system to automatically run based on the desired number of times. The saved files will then be assessed from the run.py file.
