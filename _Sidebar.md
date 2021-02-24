@@ -1,5 +1,5 @@
 * [About](Placeholder)
-* [Instructions](Placeholder)
+* [Instructions](https://github.com/grimechristopher/wildfire-detection/wiki/Running-the-Project)
 * [Documentation](https://github.com/grimechristopher/wildfire-detection/wiki/Documentation)
   * [detect_smoke.py](https://github.com/grimechristopher/wildfire-detection/wiki/detect_smoke.py)
   * [train_model.py](https://github.com/grimechristopher/wildfire-detection/wiki/train_model.py)
