@@ -1,4 +1,4 @@
-* [About](Placeholder)
+* [About](About)
 * [Running The Project](Running-the-Project)
 * [Documentation](Documentation)
   * [detect_smoke.py](detect_smoke.py)
